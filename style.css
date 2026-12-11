@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+     background: linear-gradient(90deg in oklch, oklch(82.28% 0.0193 73.83) 0.0%, oklch(78.84% 0.0226 66.00) 16.7%, oklch(73.96% 0.0272 55.00) 33.3%, oklch(69.29% 0.0317 45.30) 50.0%, oklch(65.06% 0.0359 38.17) 66.7%, oklch(61.05% 0.0399 32.34) 83.3%, oklch(58.27% 0.0427 28.39) 100.0%);
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    border-radius: 15px;
+    transition: transform .4s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    border: 2px solid rgb(53, 19, 19);
+}
+
+h1 {
+    color: rgba(53, 19, 19, 0.913);
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-style:bold;
+     
+}
+
+p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+button {
+    background: rgb(53, 19, 19);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: rgb(33, 12, 12);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
